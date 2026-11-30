@@ -1,7 +1,8 @@
 import { useState } from 'react';
-import { StyleSheet, TouchableOpacity } from 'react-native';
+import { StyleSheet } from 'react-native';
 import { ThemedView } from '@/components/themed-view';
 import { ThemedText } from '@/components/themed-text';
+import { BotonCantidad } from '@/components/boton';
 
 export default function HomeScreen() {
     const [cantidad, setCantidad] = useState(0);
@@ -16,15 +17,12 @@ export default function HomeScreen() {
         <ThemedText style={styles.precio}>$ 18.000 COP</ThemedText>
 
          <ThemedView style={styles.controles}>
-            <TouchableOpacity style={styles.boton} onPress={() => setCantidad(cantidad - 1)}>
-            <ThemedText style={styles.textoBoton}>-</ThemedText>
-            </TouchableOpacity>
+
+        <BotonCantidad simbolo="-" onPress={() => setCantidad(cantidad > 0 ? cantidad - 1 : 0)} />
 
           <ThemedText style={styles.cantidadTexto}>{cantidad}</ThemedText>
 
-            <TouchableOpacity style={styles.boton} onPress={() => setCantidad(cantidad + 1)}>
-             <ThemedText style={styles.textoBoton}>+</ThemedText>
-          </TouchableOpacity>
+          <BotonCantidad simbolo="+" onPress={() => setCantidad(cantidad + 1)} /> 
         </ThemedView>
       </ThemedView>
 
