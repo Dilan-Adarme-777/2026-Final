@@ -54,3 +54,88 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+---
+
+# Mi App de Pedidos
+
+Aplicación móvil de pedidos creada con Expo y React Native como ejercicio de uso de componentes visuales, estado y temas claro/oscuro. La pantalla permite seleccionar hamburguesas clásicas y consultar el total del pedido.
+
+## Información de la actividad
+
+- **Centro:** Centro de Gestión de Mercados, Logística y TIC (CGMLTI)
+- **Programa:** Análisis y Desarrollo de Software (ADSO)
+- **Competencia:** 38368 - Desarrollar la solución de software de acuerdo con el diseño y metodologías de desarrollo
+- **Resultado de aprendizaje:** 593108 - 04 Codificar el software de acuerdo con el diseño establecido
+- **Instructor:** Jhonny Orlando Guerrero Matabanchoy
+- **Fase del proyecto:** Ejecución
+
+## Funcionalidades
+
+- Muestra una tarjeta con el producto **Hamburguesa Clásica** y su precio de **$18.000 COP**.
+- Permite aumentar o disminuir la cantidad mediante botones; la cantidad no baja de cero.
+- Calcula y muestra el total a pagar según la cantidad seleccionada.
+- Usa `ThemedView` y `ThemedText` para adaptar la interfaz al tema claro u oscuro del dispositivo.
+- Mantiene los botones de cantidad en un componente reutilizable.
+
+## Tecnologías y librerías
+
+| Tecnología o librería | Uso en el proyecto |
+| --- | --- |
+| [Expo](https://docs.expo.dev/) | Herramientas y servidor de desarrollo para ejecutar la aplicación. |
+| [React](https://react.dev/) | Componentes y estado de la interfaz; `useState` mantiene la cantidad seleccionada. |
+| [React Native](https://reactnative.dev/docs/getting-started) | Componentes nativos y estilos, como `StyleSheet` y `TouchableOpacity`. |
+| [Expo Router](https://docs.expo.dev/router/introduction/) | Enrutamiento basado en archivos; la pantalla principal está en `src/app/index.tsx`. |
+| [TypeScript](https://www.typescriptlang.org/docs/) | Tipado de la aplicación y de las propiedades de los componentes. |
+| `react-native-safe-area-context` | Soporte para las áreas seguras de la pantalla en dispositivos móviles. |
+
+Los paquetes y sus versiones instaladas están declarados en `package.json` y fijados para la instalación en `package-lock.json`. Para conocer las versiones exactas, consulta esos archivos.
+
+## Requisitos
+
+- Node.js y npm instalados.
+- Expo Go en un teléfono compatible, o un emulador Android/iOS configurado.
+
+## Instalación y ejecución
+
+Desde la carpeta del proyecto (`mi-app-pedidos`), instala las dependencias e inicia Expo:
+
+```bash
+npm install
+npx expo start
+```
+
+Cuando aparezca el código QR, puedes abrirlo con Expo Go. También puedes iniciar directamente en una plataforma:
+
+```bash
+npm run android
+npm run ios
+npm run web
+```
+
+Si la terminal no encuentra los archivos del proyecto, comprueba que estés dentro de la carpeta `mi-app-pedidos` antes de ejecutar los comandos.
+
+## Estructura del proyecto
+
+```text
+mi-app-pedidos/
+├── src/
+│   ├── app/
+│   │   ├── _layout.tsx       # Navegación y layout de Expo Router
+│   │   ├── explore.tsx       # Pantalla de exploración
+│   │   └── index.tsx         # Pantalla principal del pedido
+│   ├── components/
+│   │   ├── boton.tsx         # Botón reutilizable para cambiar la cantidad
+│   │   ├── themed-text.tsx   # Texto que responde al tema del dispositivo
+│   │   └── themed-view.tsx   # Contenedor que responde al tema del dispositivo
+│   ├── constants/            # Colores y constantes del tema
+│   └── hooks/                # Hooks para consultar el tema del dispositivo
+├── assets/                   # Imágenes y otros recursos
+├── app.json                  # Configuración de Expo
+├── package.json              # Dependencias y comandos del proyecto
+└── tsconfig.json             # Configuración de TypeScript
+```
+
+## Repositorio
+
+[Dilan-Adarme-777/2026-Final](https://github.com/Dilan-Adarme-777/2026-Final)
